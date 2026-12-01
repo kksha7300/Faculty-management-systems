@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faculty Management - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- login form -->
+  <div class="box" id="loginBox">
+    <h2>Faculty Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p class="msg" id="loginMsg"></p>
+    <p class="link" onclick="showRegister()">New user? Register here</p>
+  </div>
+
+  <!-- register form -->
+  <div class="box" id="registerBox" style="display:none">
+    <h2>Register</h2>
+    <input type="text" id="regName" placeholder="Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+    <select id="regRole">
+      <option value="staff">Staff</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button onclick="register()">Register</button>
+    <p class="msg" id="regMsg"></p>
+    <p class="link" onclick="showLogin()">Already have an account? Login</p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

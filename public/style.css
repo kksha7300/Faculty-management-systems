@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f2f4f8;
+}
+
+/* login page */
+.box {
+  width: 360px;
+  margin: 70px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.box h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f55b5;
+}
+
+.link {
+  text-align: center;
+  color: #2d6cdf;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.msg {
+  text-align: center;
+  color: red;
+  font-size: 14px;
+}
+
+/* dashboard */
+.navbar {
+  background: #2d6cdf;
+  color: white;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar button {
+  width: auto;
+  background: white;
+  color: #2d6cdf;
+  margin: 0;
+}
+
+.container {
+  padding: 20px 25px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px #ccc;
+  flex: 1;
+  min-width: 260px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: #e8eefc;
+}
+
+.del-btn {
+  background: #d93838;
+  width: auto;
+  padding: 5px 10px;
+  margin: 0;
+}

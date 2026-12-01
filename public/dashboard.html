@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faculty Management - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h3>Faculty Management System</h3>
+    <div>
+      <span id="roleText"></span> &nbsp;
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- admin only section -->
+    <div id="adminSection">
+      <div class="row">
+
+        <div class="card">
+          <h3>Add Department</h3>
+          <input type="text" id="deptName" placeholder="Department name">
+          <input type="text" id="deptDesc" placeholder="Description">
+          <button onclick="addDepartment()">Add</button>
+        </div>
+
+        <div class="card">
+          <h3>Add Designation</h3>
+          <input type="text" id="desigTitle" placeholder="e.g. Professor">
+          <button onclick="addDesignation()">Add</button>
+        </div>
+
+        <div class="card">
+          <h3>Add Subject</h3>
+          <input type="text" id="subName" placeholder="Subject name">
+          <input type="text" id="subCode" placeholder="Subject code">
+          <select id="subDept"></select>
+          <button onclick="addSubject()">Add</button>
+        </div>
+
+      </div>
+
+      <div class="card">
+        <h3>Add Faculty</h3>
+        <div class="row">
+          <div style="flex:1; min-width:220px">
+            <input type="text" id="facName" placeholder="Name">
+            <input type="email" id="facEmail" placeholder="Email">
+            <input type="text" id="facPhone" placeholder="Phone">
+            <input type="text" id="facQual" placeholder="Qualification">
+          </div>
+          <div style="flex:1; min-width:220px">
+            <select id="facDept"></select>
+            <select id="facDesig"></select>
+            <p style="margin:6px 0">Subjects (hold Ctrl to select many):</p>
+            <select id="facSubjects" multiple size="4"></select>
+          </div>
+        </div>
+        <button onclick="addFaculty()">Add Faculty</button>
+      </div>
+    </div>
+
+    <!-- faculty list -->
+    <h3>All Faculty</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Department</th>
+          <th>Designation</th>
+          <th>Subjects</th>
+          <th id="actionHead">Action</th>
+        </tr>
+      </thead>
+      <tbody id="facultyTable"></tbody>
+    </table>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
